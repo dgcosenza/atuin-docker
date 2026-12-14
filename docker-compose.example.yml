@@ -1,0 +1,25 @@
+services:
+  atuin:
+    image: dgcosenza/atuin:latest
+    container_name: atuin
+    restart: unless-stopped
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    tmpfs:
+      - /tmp:noexec,nosuid,size=16m
+    volumes:
+      - atuin_config:/config
+    environment:
+      TZ: UTC
+      ATUIN_HOST: 0.0.0.0
+      ATUIN_PORT: "8888"
+      ATUIN_OPEN_REGISTRATION: "false"
+      ATUIN_DB_URI: ${ATUIN_DB_URI:-sqlite:///config/atuin.db}
+    ports:
+      - "127.0.0.1:8888:8888"
+
+volumes:
+  atuin_config:
