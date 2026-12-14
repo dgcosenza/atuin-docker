@@ -54,7 +54,17 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 | Component | Resolved Version |
 | --- | --- |
 | Atuin Server | `18.28.0` |
-| Base OS | `Debian 13 (trixie-slim)` |
+| Base OS | `Debian 13.8 (trixie-slim)` |
+| Architectures | `linux/amd64, linux/arm64` |
+| Compressed size (per arch) | `amd64: 44.3 MB, arm64: 44.5 MB` |
+| Last verified build (UTC) | `2026-12-14` |
+| Published multi-arch digest | `dgcosenza/atuin@sha256:3aa66acd0218092dfdefd750d38269fc8dd0a71e8fe2ceca93ed9797484c0836` |
+| GHCR mirror | `ghcr.io/dgcosenza/atuin@sha256:3aa66acd0218092dfdefd750d38269fc8dd0a71e8fe2ceca93ed9797484c0836` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/atuin@sha256:3aa66acd0218092dfdefd750d38269fc8dd0a71e8fe2ceca93ed9797484c0836` |
+| Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
+| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (13 upstream-unfixed) |
+
+Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-119373`, `CVE-2026-119374`, `CVE-2026-119379`, `CVE-2026-12064`, `CVE-2026-16742`, `CVE-2026-54369`, `CVE-2026-76642`, `CVE-2026-78408`, `CVE-2026-78409` (+3 more in CI artifacts).
 <!-- versions:end -->
 
 ---
