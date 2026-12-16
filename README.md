@@ -58,14 +58,14 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Compressed size (per arch) | `amd64: 44.3 MB, arm64: 44.5 MB` |
-| Last verified build (UTC) | `2026-12-14` |
-| Published multi-arch digest | `dgcosenza/atuin@sha256:fe5299a0cd7df8b27dbdac79a7cddd25e717fd90b80e67b4a8bff9b6831eb8ac` |
-| GHCR mirror | `ghcr.io/dgcosenza/atuin@sha256:fe5299a0cd7df8b27dbdac79a7cddd25e717fd90b80e67b4a8bff9b6831eb8ac` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/atuin@sha256:fe5299a0cd7df8b27dbdac79a7cddd25e717fd90b80e67b4a8bff9b6831eb8ac` |
+| Last verified build (UTC) | `2026-12-16` |
+| Published multi-arch digest | `dgcosenza/atuin@sha256:4b1f562544aab8456618992214c228d0653b3993314604e5bd3139121b982331` |
+| GHCR mirror | `ghcr.io/dgcosenza/atuin@sha256:4b1f562544aab8456618992214c228d0653b3993314604e5bd3139121b982331` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/atuin@sha256:4b1f562544aab8456618992214c228d0653b3993314604e5bd3139121b982331` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
-| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (13 upstream-unfixed) |
+| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (14 upstream-unfixed) |
 
-Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-119373`, `CVE-2026-119374`, `CVE-2026-119379`, `CVE-2026-12064`, `CVE-2026-16742`, `CVE-2026-54369`, `CVE-2026-76642`, `CVE-2026-78408`, `CVE-2026-78409` (+3 more in CI artifacts).
+Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-119373`, `CVE-2026-119374`, `CVE-2026-119379`, `CVE-2026-12064`, `CVE-2026-16742`, `CVE-2026-54369`, `CVE-2026-76642`, `CVE-2026-78408`, `CVE-2026-78409` (+4 more in CI artifacts).
 <!-- versions:end -->
 
 ---
