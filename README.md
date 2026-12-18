@@ -55,16 +55,23 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 <!-- versions:start -->
 | Component | Resolved Version |
 | --- | --- |
-| Atuin Server | `18.28.0` |
+| Atuin Server | `18.29.0` |
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
-| Compressed size (per arch) | `amd64: 44.3 MB, arm64: 44.5 MB` |
-| Last verified build (UTC) | `2026-12-17` |
-| Published multi-arch digest | `dgcosenza/atuin@sha256:1f8976b2dfbb1ab744ee1466e3af128a48cf207ba51f9a49933929eb4d44ecf8` |
-| GHCR mirror | `ghcr.io/dgcosenza/atuin@sha256:1f8976b2dfbb1ab744ee1466e3af128a48cf207ba51f9a49933929eb4d44ecf8` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/atuin@sha256:1f8976b2dfbb1ab744ee1466e3af128a48cf207ba51f9a49933929eb4d44ecf8` |
+| Compressed size (per arch) | `amd64: 44.3 MB, arm64: 44.6 MB` |
+| Last verified build (UTC) | `2026-12-18` |
+| Published multi-arch digest | `dgcosenza/atuin@sha256:1d9e97dddc824f84e16c181e73eadcb4c74604dbe2b2c5a89810a5d26b050451` |
+| GHCR mirror | `ghcr.io/dgcosenza/atuin@sha256:1d9e97dddc824f84e16c181e73eadcb4c74604dbe2b2c5a89810a5d26b050451` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/atuin@sha256:1d9e97dddc824f84e16c181e73eadcb4c74604dbe2b2c5a89810a5d26b050451` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (16 upstream-unfixed) |
+
+**Recent upstream changes:**
+- *(common)* Retry opening database when locked by another connection ([#5006](https://github.com/atuinsh/atuin/issues/5006))
+- *(daemon)* Keep history available while the threads database migrates ([#5014](https://github.com/atuinsh/atuin/issues/5014))
+- *(history)* ANALYZE on rebuild ([#5012](https://github.com/atuinsh/atuin/issues/5012))
+- *(mcp)* Search threads selectively and bound transcript pages
+- *(mcp)* Recover from daemon version mismatches without dropping the session ([#4981](https://github.com/atuinsh/atuin/issues/4981))
 
 Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-119373`, `CVE-2026-119374`, `CVE-2026-119379`, `CVE-2026-119586`, `CVE-2026-12064`, `CVE-2026-137717`, `CVE-2026-16742`, `CVE-2026-54369`, `CVE-2026-76642` (+6 more in CI artifacts).
 <!-- versions:end -->
