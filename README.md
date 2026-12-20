@@ -29,6 +29,7 @@
 [![Upstream License](https://img.shields.io/badge/upstream-MIT-green?logo=opensourceinitiative&logoColor=white)](https://github.com/atuinsh/atuin/blob/main/LICENSE)
 [![GitHub Issues](https://img.shields.io/github/issues/dgcosenza/atuin-docker?logo=github)](https://github.com/dgcosenza/atuin-docker/issues)
 [![FNX Labs Catalog](https://img.shields.io/badge/catalog-FNX%20Labs-0b1020?logo=githubpages&logoColor=white)](https://dgcosenza.github.io/)
+[![Retention Policy](https://img.shields.io/endpoint?url=https%3A%2F%2Fdgcosenza.github.io%2Fbadges%2Fcatalog%2Fretention.json)](https://dgcosenza.github.io/#retention-policy)
 
 A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container image of [Atuin Server](https://atuin.sh/) — encrypted shell history sync server compiled from official Rust source. Maintained by **Daniel G. Cosenza from FNX Labs**.
 
@@ -82,6 +83,8 @@ Identical OCI digests are published to **Docker Hub** (`dgcosenza/atuin`), **GHC
 | `<version>` (e.g. `18.28.0`) | Moving | Latest Debian 13 rebuild of that Atuin release. |
 | `18` | Moving | Latest verified Atuin 18.x build. |
 | `latest` | Moving | Latest verified Atuin Server build. |
+
+**Retention policy:** Floating/series tags (`latest`, version series) and GitHub Releases are kept indefinitely; current + 2 prior upstream versions are protected; daily `*-YYYYMMDD` snapshots are retained for **30 days** (min 14) and `sha-*` tags for **14 days** (min 7), pruned weekly on Sundays — see the [FNX Labs Retention & Cleanup Policy](https://dgcosenza.github.io/#retention-policy).
 
 **Production pinning:** Pin by immutable digest:
 
