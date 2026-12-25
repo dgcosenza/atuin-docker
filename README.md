@@ -60,10 +60,10 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Compressed size (per arch) | `amd64: 44.3 MB, arm64: 44.6 MB` |
-| Last verified build (UTC) | `2026-12-24` |
-| Published multi-arch digest | `dgcosenza/atuin@sha256:5bdfada6131efe65581488a1795a1c7049fae9e86b90291037b1efa43215c5d7` |
-| GHCR mirror | `ghcr.io/dgcosenza/atuin@sha256:5bdfada6131efe65581488a1795a1c7049fae9e86b90291037b1efa43215c5d7` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/atuin@sha256:5bdfada6131efe65581488a1795a1c7049fae9e86b90291037b1efa43215c5d7` |
+| Last verified build (UTC) | `2026-12-25` |
+| Published multi-arch digest | `dgcosenza/atuin@sha256:1d6db5111a7c717b28d9a5bd73b00f7e4171b515a9892fc2da6a4cca111dd78b` |
+| GHCR mirror | `ghcr.io/dgcosenza/atuin@sha256:1d6db5111a7c717b28d9a5bd73b00f7e4171b515a9892fc2da6a4cca111dd78b` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/atuin@sha256:1d6db5111a7c717b28d9a5bd73b00f7e4171b515a9892fc2da6a4cca111dd78b` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (21 upstream-unfixed) |
 
