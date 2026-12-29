@@ -13,12 +13,23 @@ FROM ${RUST_BASE} AS builder
 
 SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 
+ARG TARGETARCH
 ARG ATUIN_VERSION
 ARG DEBIAN_FRONTEND=noninteractive
 
 WORKDIR /src
 
 RUN set -eux; \
+    expected_arch="${TARGETARCH:-}"; \
+    case "${expected_arch}" in \
+        386) expected_arch="i386" ;; \
+        arm) expected_arch="armhf" ;; \
+    esac; \
+    actual_arch="$(dpkg --print-architecture)"; \
+    if [ -n "${expected_arch}" ] && [ "${actual_arch}" != "${expected_arch}" ]; then \
+        echo "ERROR: stage architecture ${actual_arch} does not match TARGETARCH=${TARGETARCH:-}" >&2; \
+        exit 1; \
+    fi; \
     apt-get update; \
     apt-get -y --no-install-recommends upgrade; \
     apt-get install -y --no-install-recommends \
@@ -40,9 +51,20 @@ FROM ${DEBIAN_BASE} AS os-base
 
 SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 
+ARG TARGETARCH
 ARG DEBIAN_FRONTEND=noninteractive
 
 RUN set -eux; \
+    expected_arch="${TARGETARCH:-}"; \
+    case "${expected_arch}" in \
+        386) expected_arch="i386" ;; \
+        arm) expected_arch="armhf" ;; \
+    esac; \
+    actual_arch="$(dpkg --print-architecture)"; \
+    if [ -n "${expected_arch}" ] && [ "${actual_arch}" != "${expected_arch}" ]; then \
+        echo "ERROR: stage architecture ${actual_arch} does not match TARGETARCH=${TARGETARCH:-}" >&2; \
+        exit 1; \
+    fi; \
     apt-get update; \
     apt-get -y --no-install-recommends upgrade; \
     apt-get install -y --no-install-recommends \
