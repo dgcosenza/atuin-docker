@@ -4,6 +4,20 @@ All notable changes to `dgcosenza/atuin` are documented in this file.
 
 Maintained by **Daniel G. Cosenza from FNX Labs**.
 
+## [18.30.0] - 2026-12-30
+
+### Automated Daily Build
+- Verified components: Atuin Server `18.30.0`, Base OS `Debian 13.8 (trixie-slim)`.
+- Architectures verified: `linux/amd64, linux/arm64` (native smoke tests + Dive efficiency gate).
+- Upstream changes:
+  - After this version has opened your history, 18.29.0 can't open it anymore. If you might want to go back, first back up your Atuin data directory.
+  - `%`, `_`, `*`, `?` and `[` match literally in fulltext and fuzzy search. For patterns, use a regex such as `r/^git (push|pull)/`.
+  - `atuin search` rejects `--limit 0`, and negative values of `--limit` and `--offset`. To get every match, leave `--limit` out.
+  - `[threads.resume]` templates now expand `~` and environment variables. If a template needs a literal `$`, as in `sh -c '... "$1"'`, put it in single quotes. A variable that isn'...
+  - You can log in to Atuin Hub with an API token, for example on a server or in CI: `atuin login --token - < token.txt`, or set `ATUIN_API_TOKEN`. You still need your encryption ke...
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (21 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/atuin@sha256:38f0c945262d7489dbc53c8735232f816681a8dcdfbd55faa0967ffd811044aa` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
 ## [18.29.0] - 2026-12-29
 
 ### Automated Daily Build
