@@ -56,25 +56,25 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 <!-- versions:start -->
 | Component | Resolved Version |
 | --- | --- |
-| Atuin Server | `18.30.0` |
+| Atuin Server | `18.30.1` |
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Compressed size (per arch) | `amd64: 44.4 MB, arm64: 44.7 MB` |
-| Last verified build (UTC) | `2026-12-30` |
-| Published multi-arch digest | `dgcosenza/atuin@sha256:38f0c945262d7489dbc53c8735232f816681a8dcdfbd55faa0967ffd811044aa` |
-| GHCR mirror | `ghcr.io/dgcosenza/atuin@sha256:38f0c945262d7489dbc53c8735232f816681a8dcdfbd55faa0967ffd811044aa` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/atuin@sha256:38f0c945262d7489dbc53c8735232f816681a8dcdfbd55faa0967ffd811044aa` |
+| Last verified build (UTC) | `2026-12-31` |
+| Published multi-arch digest | `dgcosenza/atuin@sha256:118e1e7743a7f4ee5bd6742aa85a047ee853aafef3dfabb6b8b28e1047bcd614` |
+| GHCR mirror | `ghcr.io/dgcosenza/atuin@sha256:118e1e7743a7f4ee5bd6742aa85a047ee853aafef3dfabb6b8b28e1047bcd614` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/atuin@sha256:118e1e7743a7f4ee5bd6742aa85a047ee853aafef3dfabb6b8b28e1047bcd614` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
-| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (21 upstream-unfixed) |
+| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (22 upstream-unfixed) |
 
 **Recent upstream changes:**
-- After this version has opened your history, 18.29.0 can't open it anymore. If you might want to go back, first back up your Atuin data directory.
-- `%`, `_`, `*`, `?` and `[` match literally in fulltext and fuzzy search. For patterns, use a regex such as `r/^git (push|pull)/`.
-- `atuin search` rejects `--limit 0`, and negative values of `--limit` and `--offset`. To get every match, leave `--limit` out.
-- `[threads.resume]` templates now expand `~` and environment variables. If a template needs a literal `$`, as in `sh -c '... "$1"'`, put it in single quotes. A variable that isn'...
-- You can log in to Atuin Hub with an API token, for example on a server or in CI: `atuin login --token - < token.txt`, or set `ATUIN_API_TOKEN`. You still need your encryption ke...
+- *(clipboard)* Also send OSC 52 when copying in tmux ([#5129](https://github.com/atuinsh/atuin/issues/5129))
+- *(inspector)* Keep exit counts visible on short bars ([#4201](https://github.com/atuinsh/atuin/issues/4201))
+- *(nushell)* Redraw multi-line prompts in place after search ([#2979](https://github.com/atuinsh/atuin/issues/2979))
+- *(search)* Keep running commands out of --exclude-exit 0 ([#4054](https://github.com/atuinsh/atuin/issues/4054))
+- *(threads)* Replace a smolqlite database whose message metadata is damaged ([#5112](https://github.com/atuinsh/atuin/issues/5112))
 
-Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-119373`, `CVE-2026-119374`, `CVE-2026-119379`, `CVE-2026-119586`, `CVE-2026-12064`, `CVE-2026-137717`, `CVE-2026-144713`, `CVE-2026-144715`, `CVE-2026-146838` (+11 more in CI artifacts).
+Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-119373`, `CVE-2026-119374`, `CVE-2026-119379`, `CVE-2026-119586`, `CVE-2026-12064`, `CVE-2026-137717`, `CVE-2026-144713`, `CVE-2026-144715`, `CVE-2026-146838` (+12 more in CI artifacts).
 <!-- versions:end -->
 
 ---

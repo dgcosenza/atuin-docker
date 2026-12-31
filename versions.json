@@ -3,8 +3,8 @@
   "upstream_name": "atuinsh/atuin",
   "upstream_license": "MIT",
   "packaging_license": "MIT",
-  "upstream_version": "18.30.0",
-  "changelog_version": "18.30.0",
+  "upstream_version": "18.30.1",
+  "changelog_version": "18.30.1",
   "architectures": [
     "linux/amd64",
     "linux/arm64"
@@ -16,16 +16,16 @@
   "signed": true,
   "slsa_provenance": true,
   "components": {
-    "Atuin Server": "18.30.0",
+    "Atuin Server": "18.30.1",
     "Base OS": "Debian 13.8 (trixie-slim)"
   },
   "base_image": "debian:trixie-slim",
   "base_digest": "sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979",
   "debian_version": "13.8",
-  "build_date": "2026-12-30",
-  "built_at_utc": "2026-12-30T13:09:30Z",
-  "image_digest": "dgcosenza/atuin@sha256:38f0c945262d7489dbc53c8735232f816681a8dcdfbd55faa0967ffd811044aa",
-  "ghcr_digest": "ghcr.io/dgcosenza/atuin@sha256:38f0c945262d7489dbc53c8735232f816681a8dcdfbd55faa0967ffd811044aa",
+  "build_date": "2026-12-31",
+  "built_at_utc": "2026-12-31T13:29:25Z",
+  "image_digest": "dgcosenza/atuin@sha256:118e1e7743a7f4ee5bd6742aa85a047ee853aafef3dfabb6b8b28e1047bcd614",
+  "ghcr_digest": "ghcr.io/dgcosenza/atuin@sha256:118e1e7743a7f4ee5bd6742aa85a047ee853aafef3dfabb6b8b28e1047bcd614",
   "fixable_critical_high": 0,
   "unfixed_cves": [
     "CVE-2025-69720",
@@ -40,6 +40,7 @@
     "CVE-2026-146838",
     "CVE-2026-154739",
     "CVE-2026-154740",
+    "CVE-2026-159452",
     "CVE-2026-16742",
     "CVE-2026-54369",
     "CVE-2026-76642",
