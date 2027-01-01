@@ -60,19 +60,12 @@ A source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container ima
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Compressed size (per arch) | `amd64: 44.4 MB, arm64: 44.7 MB` |
-| Last verified build (UTC) | `2026-12-31` |
-| Published multi-arch digest | `dgcosenza/atuin@sha256:118e1e7743a7f4ee5bd6742aa85a047ee853aafef3dfabb6b8b28e1047bcd614` |
-| GHCR mirror | `ghcr.io/dgcosenza/atuin@sha256:118e1e7743a7f4ee5bd6742aa85a047ee853aafef3dfabb6b8b28e1047bcd614` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/atuin@sha256:118e1e7743a7f4ee5bd6742aa85a047ee853aafef3dfabb6b8b28e1047bcd614` |
+| Last verified build (UTC) | `2027-01-01` |
+| Published multi-arch digest | `dgcosenza/atuin@sha256:28e8cd5fe83416e9672a295bd874792eb84984b2fc037623d7bfa7cac946edf6` |
+| GHCR mirror | `ghcr.io/dgcosenza/atuin@sha256:28e8cd5fe83416e9672a295bd874792eb84984b2fc037623d7bfa7cac946edf6` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/atuin@sha256:28e8cd5fe83416e9672a295bd874792eb84984b2fc037623d7bfa7cac946edf6` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (22 upstream-unfixed) |
-
-**Recent upstream changes:**
-- *(clipboard)* Also send OSC 52 when copying in tmux ([#5129](https://github.com/atuinsh/atuin/issues/5129))
-- *(inspector)* Keep exit counts visible on short bars ([#4201](https://github.com/atuinsh/atuin/issues/4201))
-- *(nushell)* Redraw multi-line prompts in place after search ([#2979](https://github.com/atuinsh/atuin/issues/2979))
-- *(search)* Keep running commands out of --exclude-exit 0 ([#4054](https://github.com/atuinsh/atuin/issues/4054))
-- *(threads)* Replace a smolqlite database whose message metadata is damaged ([#5112](https://github.com/atuinsh/atuin/issues/5112))
 
 Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-119373`, `CVE-2026-119374`, `CVE-2026-119379`, `CVE-2026-119586`, `CVE-2026-12064`, `CVE-2026-137717`, `CVE-2026-144713`, `CVE-2026-144715`, `CVE-2026-146838` (+12 more in CI artifacts).
 <!-- versions:end -->
