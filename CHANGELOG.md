@@ -4,6 +4,15 @@ All notable changes to `dgcosenza/atuin` are documented in this file.
 
 Maintained by **Daniel G. Cosenza from FNX Labs**.
 
+## [18.30.1] - 2027-01-02
+
+### Automated Daily Build
+- Verified components: Atuin Server `18.30.1`, Base OS `Debian 13.8 (trixie-slim)`.
+- Architectures verified: `linux/amd64, linux/arm64` (native smoke tests + Dive efficiency gate).
+- Upstream status: refreshed base OS, dependencies, and supply-chain attestations.
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (22 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/atuin@sha256:aa7ad5ddc6797bafdcc8bac77ff7c006967cc5340be1f4bc63b770e11c5ddd5a` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
 ## [18.30.1] - 2027-01-01
 
 ### Automated Daily Build
